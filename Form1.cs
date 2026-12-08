@@ -16,6 +16,13 @@ public partial class Form1 : Form
         AddButton("-", 90, (a, b) => a - b);
         AddButton("×", 160, (a, b) => a * b);  //adding new buttons for multiplication and division
         AddButton("÷", 230, (a, b) => b == 0 ? throw new DivideByZeroException() : a / b);
+
+        string path = System.IO.Path.Combine(
+    AppContext.BaseDirectory, "Help.txt");
+        if (System.IO.File.Exists(path))
+            MessageBox.Show(System.IO.File.ReadAllText(path));
+        else
+            MessageBox.Show("Help.txt is missing.");
     }
 
     private void AddButton(string text, int left, Func<double, double, double> operation)

@@ -6,9 +6,14 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-	  <Version>1.1.0</Version>
+	  <Version>1.2.0</Version>
 	  <Product>SimpleCalculator</Product>
 	  <Company>Logan Kimbers</Company>
   </PropertyGroup>
 
+	<ItemGroup>
+		<None Update="Help.txt"
+			  CopyToOutputDirectory="PreserveNewest"
+			  CopyToPublishDirectory="PreserveNewest" />
+	</ItemGroup>
 </Project>
